@@ -202,5 +202,11 @@
     "pnl": 5.0669,
     "reason": "profit target SBUX",
     "cumulative": 12.1863
+  },
+  {
+    "ts": "2026-11-04T20:57:32",
+    "pnl": 0.5524,
+    "reason": "stale exit SRE",
+    "cumulative": 12.7387
   }
 ]

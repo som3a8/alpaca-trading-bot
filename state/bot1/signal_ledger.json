@@ -298,5 +298,15 @@
     "hold_total": 0,
     "total_pnl": 1.4595,
     "trade_count": 1
+  },
+  "SRE": {
+    "buy_correct": 1,
+    "buy_total": 1,
+    "sell_correct": 0,
+    "sell_total": 0,
+    "hold_correct": 0,
+    "hold_total": 0,
+    "total_pnl": 0.5524,
+    "trade_count": 1
   }
 }
