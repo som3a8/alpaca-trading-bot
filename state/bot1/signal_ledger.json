@@ -251,13 +251,13 @@
   },
   "SBUX": {
     "buy_correct": 2,
-    "buy_total": 3,
+    "buy_total": 4,
     "sell_correct": 0,
     "sell_total": 0,
     "hold_correct": 0,
     "hold_total": 0,
-    "total_pnl": 5.0406,
-    "trade_count": 3
+    "total_pnl": 4.874,
+    "trade_count": 4
   },
   "EXE": {
     "buy_correct": 0,
@@ -307,6 +307,26 @@
     "hold_correct": 0,
     "hold_total": 0,
     "total_pnl": 0.5524,
+    "trade_count": 1
+  },
+  "LNT": {
+    "buy_correct": 1,
+    "buy_total": 1,
+    "sell_correct": 0,
+    "sell_total": 0,
+    "hold_correct": 0,
+    "hold_total": 0,
+    "total_pnl": 0.7107,
+    "trade_count": 1
+  },
+  "CSCO": {
+    "buy_correct": 1,
+    "buy_total": 1,
+    "sell_correct": 0,
+    "sell_total": 0,
+    "hold_correct": 0,
+    "hold_total": 0,
+    "total_pnl": 0.3046,
     "trade_count": 1
   }
 }

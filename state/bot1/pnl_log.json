@@ -208,5 +208,17 @@
     "pnl": 0.5524,
     "reason": "stale exit SRE",
     "cumulative": 12.7387
+  },
+  {
+    "ts": "2026-12-22T20:27:19",
+    "pnl": 0.7107,
+    "reason": "stale exit LNT",
+    "cumulative": 13.4494
+  },
+  {
+    "ts": "2026-12-22T20:47:57",
+    "pnl": -0.1666,
+    "reason": "stale exit SBUX",
+    "cumulative": 13.2828
   }
 ]
