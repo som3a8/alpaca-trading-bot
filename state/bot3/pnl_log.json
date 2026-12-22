@@ -412,5 +412,11 @@
     "pnl": -0.0217,
     "reason": "stale exit ALB",
     "cumulative": -51.918
+  },
+  {
+    "ts": "2026-12-22T20:12:10",
+    "pnl": 1.4756,
+    "reason": "stale exit DHI",
+    "cumulative": -50.4424
   }
 ]
