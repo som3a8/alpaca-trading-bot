@@ -508,5 +508,35 @@
     "pnl": -0.8784,
     "reason": "stale exit AVGO",
     "cumulative": -70.0746
+  },
+  {
+    "ts": "2026-12-23T19:59:33",
+    "pnl": 0.4432,
+    "reason": "stale exit AMZN",
+    "cumulative": -69.6314
+  },
+  {
+    "ts": "2026-12-23T19:59:34",
+    "pnl": 0.1128,
+    "reason": "stale exit AVGO",
+    "cumulative": -69.5186
+  },
+  {
+    "ts": "2026-12-23T19:59:34",
+    "pnl": 0.0316,
+    "reason": "stale exit HSIC",
+    "cumulative": -69.487
+  },
+  {
+    "ts": "2026-12-23T19:59:34",
+    "pnl": -0.3799,
+    "reason": "stale exit META",
+    "cumulative": -69.8669
+  },
+  {
+    "ts": "2026-12-23T20:38:13",
+    "pnl": -0.4285,
+    "reason": "stale exit INFQ",
+    "cumulative": -70.2954
   }
 ]

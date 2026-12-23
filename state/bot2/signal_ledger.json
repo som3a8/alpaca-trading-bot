@@ -350,14 +350,14 @@
     "trade_count": 1
   },
   "AMZN": {
-    "buy_correct": 0,
-    "buy_total": 1,
+    "buy_correct": 1,
+    "buy_total": 2,
     "sell_correct": 0,
     "sell_total": 0,
     "hold_correct": 0,
     "hold_total": 0,
-    "total_pnl": -0.0025,
-    "trade_count": 1
+    "total_pnl": 0.4407,
+    "trade_count": 2
   },
   "JBHT": {
     "buy_correct": 1,
@@ -371,13 +371,13 @@
   },
   "META": {
     "buy_correct": 1,
-    "buy_total": 1,
+    "buy_total": 2,
     "sell_correct": 0,
     "sell_total": 0,
     "hold_correct": 0,
     "hold_total": 0,
-    "total_pnl": 1.5599,
-    "trade_count": 1
+    "total_pnl": 1.18,
+    "trade_count": 2
   },
   "NDSN": {
     "buy_correct": 0,
@@ -410,13 +410,33 @@
     "trade_count": 1
   },
   "AVGO": {
+    "buy_correct": 1,
+    "buy_total": 2,
+    "sell_correct": 0,
+    "sell_total": 0,
+    "hold_correct": 0,
+    "hold_total": 0,
+    "total_pnl": -0.7656,
+    "trade_count": 2
+  },
+  "HSIC": {
+    "buy_correct": 1,
+    "buy_total": 1,
+    "sell_correct": 0,
+    "sell_total": 0,
+    "hold_correct": 0,
+    "hold_total": 0,
+    "total_pnl": 0.0316,
+    "trade_count": 1
+  },
+  "INFQ": {
     "buy_correct": 0,
     "buy_total": 1,
     "sell_correct": 0,
     "sell_total": 0,
     "hold_correct": 0,
     "hold_total": 0,
-    "total_pnl": -0.8784,
+    "total_pnl": -0.4285,
     "trade_count": 1
   }
 }
