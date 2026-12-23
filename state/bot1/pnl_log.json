@@ -220,5 +220,47 @@
     "pnl": -0.1666,
     "reason": "stale exit SBUX",
     "cumulative": 13.2828
+  },
+  {
+    "ts": "2026-12-23T20:14:16",
+    "pnl": 0.0452,
+    "reason": "stale exit CMG",
+    "cumulative": 13.328
+  },
+  {
+    "ts": "2026-12-23T20:14:17",
+    "pnl": 0.5129,
+    "reason": "stale exit LMT",
+    "cumulative": 13.8409
+  },
+  {
+    "ts": "2026-12-23T20:14:17",
+    "pnl": 0.059,
+    "reason": "stale exit NI",
+    "cumulative": 13.8999
+  },
+  {
+    "ts": "2026-12-23T20:14:17",
+    "pnl": 0.1847,
+    "reason": "stale exit UPS",
+    "cumulative": 14.0846
+  },
+  {
+    "ts": "2026-12-23T20:21:20",
+    "pnl": -0.04,
+    "reason": "stale exit AIG",
+    "cumulative": 14.0446
+  },
+  {
+    "ts": "2026-12-23T20:28:04",
+    "pnl": -0.762,
+    "reason": "stale exit DRI",
+    "cumulative": 13.2826
+  },
+  {
+    "ts": "2026-12-23T21:01:20",
+    "pnl": -0.4881,
+    "reason": "stale exit BR",
+    "cumulative": 12.7945
   }
 ]
