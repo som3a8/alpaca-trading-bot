@@ -262,5 +262,29 @@
     "pnl": -0.4881,
     "reason": "stale exit BR",
     "cumulative": 12.7945
+  },
+  {
+    "ts": "2026-12-24T19:51:10",
+    "pnl": 0.1192,
+    "reason": "stale exit CAH",
+    "cumulative": 12.9137
+  },
+  {
+    "ts": "2026-12-24T19:51:10",
+    "pnl": 0.2469,
+    "reason": "stale exit COST",
+    "cumulative": 13.1606
+  },
+  {
+    "ts": "2026-12-24T19:51:11",
+    "pnl": 0.4049,
+    "reason": "stale exit IR",
+    "cumulative": 13.5655
+  },
+  {
+    "ts": "2026-12-24T19:51:11",
+    "pnl": 0.9311,
+    "reason": "stale exit SWK",
+    "cumulative": 14.4966
   }
 ]
