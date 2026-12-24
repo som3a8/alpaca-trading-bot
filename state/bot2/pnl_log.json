@@ -538,5 +538,53 @@
     "pnl": -0.4285,
     "reason": "stale exit INFQ",
     "cumulative": -70.2954
+  },
+  {
+    "ts": "2026-12-24T19:39:19",
+    "pnl": 0.8488,
+    "reason": "stale exit AMZN",
+    "cumulative": -69.4466
+  },
+  {
+    "ts": "2026-12-24T19:39:19",
+    "pnl": -0.3947,
+    "reason": "stale exit AVGO",
+    "cumulative": -69.8413
+  },
+  {
+    "ts": "2026-12-24T19:39:20",
+    "pnl": 0.0922,
+    "reason": "stale exit JBHT",
+    "cumulative": -69.7491
+  },
+  {
+    "ts": "2026-12-24T19:39:20",
+    "pnl": 1.2208,
+    "reason": "stale exit META",
+    "cumulative": -68.5283
+  },
+  {
+    "ts": "2026-12-24T20:44:29",
+    "pnl": 0.8934,
+    "reason": "stale exit AMZN",
+    "cumulative": -67.6349
+  },
+  {
+    "ts": "2026-12-24T20:44:29",
+    "pnl": -0.5899,
+    "reason": "stale exit AVGO",
+    "cumulative": -68.2248
+  },
+  {
+    "ts": "2026-12-24T20:44:29",
+    "pnl": 1.1257,
+    "reason": "stale exit META",
+    "cumulative": -67.0991
+  },
+  {
+    "ts": "2026-12-24T20:49:52",
+    "pnl": 0.0922,
+    "reason": "stale exit JBHT",
+    "cumulative": -67.0069
   }
 ]
