@@ -350,14 +350,14 @@
     "trade_count": 1
   },
   "AMZN": {
-    "buy_correct": 5,
-    "buy_total": 6,
+    "buy_correct": 6,
+    "buy_total": 7,
     "sell_correct": 0,
     "sell_total": 0,
     "hold_correct": 0,
     "hold_total": 0,
-    "total_pnl": 4.3933,
-    "trade_count": 6
+    "total_pnl": 4.5508,
+    "trade_count": 7
   },
   "JBHT": {
     "buy_correct": 5,
@@ -437,6 +437,36 @@
     "hold_correct": 0,
     "hold_total": 0,
     "total_pnl": -0.4285,
+    "trade_count": 1
+  },
+  "BE": {
+    "buy_correct": 0,
+    "buy_total": 1,
+    "sell_correct": 0,
+    "sell_total": 0,
+    "hold_correct": 0,
+    "hold_total": 0,
+    "total_pnl": -0.7593,
+    "trade_count": 1
+  },
+  "ECHO": {
+    "buy_correct": 1,
+    "buy_total": 1,
+    "sell_correct": 0,
+    "sell_total": 0,
+    "hold_correct": 0,
+    "hold_total": 0,
+    "total_pnl": 0.2905,
+    "trade_count": 1
+  },
+  "EQIX": {
+    "buy_correct": 1,
+    "buy_total": 1,
+    "sell_correct": 0,
+    "sell_total": 0,
+    "hold_correct": 0,
+    "hold_total": 0,
+    "total_pnl": 0.1094,
     "trade_count": 1
   }
 }

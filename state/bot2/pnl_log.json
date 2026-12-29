@@ -634,5 +634,29 @@
     "pnl": 0.0922,
     "reason": "stale exit JBHT",
     "cumulative": -61.4639
+  },
+  {
+    "ts": "2026-12-29T20:54:45",
+    "pnl": 0.1575,
+    "reason": "stale exit AMZN",
+    "cumulative": -61.3064
+  },
+  {
+    "ts": "2026-12-29T20:54:45",
+    "pnl": -0.7593,
+    "reason": "stale exit BE",
+    "cumulative": -62.0657
+  },
+  {
+    "ts": "2026-12-29T20:54:46",
+    "pnl": 0.2905,
+    "reason": "stale exit ECHO",
+    "cumulative": -61.7752
+  },
+  {
+    "ts": "2026-12-29T20:54:46",
+    "pnl": 0.1094,
+    "reason": "stale exit EQIX",
+    "cumulative": -61.6658
   }
 ]
