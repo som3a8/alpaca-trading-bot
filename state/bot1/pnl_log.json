@@ -316,5 +316,29 @@
     "pnl": 0.9311,
     "reason": "stale exit SWK",
     "cumulative": 16.5823
+  },
+  {
+    "ts": "2026-12-30T20:30:36",
+    "pnl": -0.547,
+    "reason": "stale exit CSX",
+    "cumulative": 16.0353
+  },
+  {
+    "ts": "2026-12-30T20:30:37",
+    "pnl": -0.5253,
+    "reason": "stale exit TSCO",
+    "cumulative": 15.51
+  },
+  {
+    "ts": "2026-12-30T20:30:37",
+    "pnl": 1.2881,
+    "reason": "stale exit V",
+    "cumulative": 16.7981
+  },
+  {
+    "ts": "2026-12-30T20:43:09",
+    "pnl": -0.3867,
+    "reason": "stale exit FSLY",
+    "cumulative": 16.4114
   }
 ]
