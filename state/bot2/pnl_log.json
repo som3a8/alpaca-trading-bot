@@ -658,5 +658,41 @@
     "pnl": 0.1094,
     "reason": "stale exit EQIX",
     "cumulative": -61.6658
+  },
+  {
+    "ts": "2026-12-30T20:22:39",
+    "pnl": -1.6749,
+    "reason": "stale exit AMZN",
+    "cumulative": -63.3407
+  },
+  {
+    "ts": "2026-12-30T20:22:39",
+    "pnl": -0.7828,
+    "reason": "stale exit KMI",
+    "cumulative": -64.1235
+  },
+  {
+    "ts": "2026-12-30T20:22:39",
+    "pnl": -0.0539,
+    "reason": "stale exit NU",
+    "cumulative": -64.1774
+  },
+  {
+    "ts": "2026-12-30T21:00:33",
+    "pnl": 0.3263,
+    "reason": "stale exit RBRK",
+    "cumulative": -63.8511
+  },
+  {
+    "ts": "2026-12-30T21:00:33",
+    "pnl": -0.4179,
+    "reason": "stale exit SKYD",
+    "cumulative": -64.269
+  },
+  {
+    "ts": "2026-12-30T21:00:33",
+    "pnl": 0.2814,
+    "reason": "stale exit VST",
+    "cumulative": -63.9876
   }
 ]

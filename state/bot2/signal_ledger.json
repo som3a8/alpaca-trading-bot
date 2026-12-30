@@ -351,13 +351,13 @@
   },
   "AMZN": {
     "buy_correct": 6,
-    "buy_total": 7,
+    "buy_total": 8,
     "sell_correct": 0,
     "sell_total": 0,
     "hold_correct": 0,
     "hold_total": 0,
-    "total_pnl": 4.5508,
-    "trade_count": 7
+    "total_pnl": 2.8759,
+    "trade_count": 8
   },
   "JBHT": {
     "buy_correct": 5,
@@ -467,6 +467,56 @@
     "hold_correct": 0,
     "hold_total": 0,
     "total_pnl": 0.1094,
+    "trade_count": 1
+  },
+  "KMI": {
+    "buy_correct": 0,
+    "buy_total": 1,
+    "sell_correct": 0,
+    "sell_total": 0,
+    "hold_correct": 0,
+    "hold_total": 0,
+    "total_pnl": -0.7828,
+    "trade_count": 1
+  },
+  "NU": {
+    "buy_correct": 0,
+    "buy_total": 1,
+    "sell_correct": 0,
+    "sell_total": 0,
+    "hold_correct": 0,
+    "hold_total": 0,
+    "total_pnl": -0.0539,
+    "trade_count": 1
+  },
+  "RBRK": {
+    "buy_correct": 1,
+    "buy_total": 1,
+    "sell_correct": 0,
+    "sell_total": 0,
+    "hold_correct": 0,
+    "hold_total": 0,
+    "total_pnl": 0.3263,
+    "trade_count": 1
+  },
+  "SKYD": {
+    "buy_correct": 0,
+    "buy_total": 1,
+    "sell_correct": 0,
+    "sell_total": 0,
+    "hold_correct": 0,
+    "hold_total": 0,
+    "total_pnl": -0.4179,
+    "trade_count": 1
+  },
+  "VST": {
+    "buy_correct": 1,
+    "buy_total": 1,
+    "sell_correct": 0,
+    "sell_total": 0,
+    "hold_correct": 0,
+    "hold_total": 0,
+    "total_pnl": 0.2814,
     "trade_count": 1
   }
 }
