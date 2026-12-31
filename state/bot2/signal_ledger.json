@@ -518,5 +518,35 @@
     "hold_total": 0,
     "total_pnl": 0.2814,
     "trade_count": 1
+  },
+  "FLEX": {
+    "buy_correct": 1,
+    "buy_total": 1,
+    "sell_correct": 0,
+    "sell_total": 0,
+    "hold_correct": 0,
+    "hold_total": 0,
+    "total_pnl": 0.6193,
+    "trade_count": 1
+  },
+  "RGTI": {
+    "buy_correct": 1,
+    "buy_total": 1,
+    "sell_correct": 0,
+    "sell_total": 0,
+    "hold_correct": 0,
+    "hold_total": 0,
+    "total_pnl": 0.4079,
+    "trade_count": 1
+  },
+  "SBAC": {
+    "buy_correct": 1,
+    "buy_total": 1,
+    "sell_correct": 0,
+    "sell_total": 0,
+    "hold_correct": 0,
+    "hold_total": 0,
+    "total_pnl": 0.2366,
+    "trade_count": 1
   }
 }

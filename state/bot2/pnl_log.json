@@ -694,5 +694,23 @@
     "pnl": 0.2814,
     "reason": "stale exit VST",
     "cumulative": -63.9876
+  },
+  {
+    "ts": "2026-12-31T20:49:52",
+    "pnl": 0.6193,
+    "reason": "stale exit FLEX",
+    "cumulative": -63.3683
+  },
+  {
+    "ts": "2026-12-31T20:49:52",
+    "pnl": 0.4079,
+    "reason": "stale exit RGTI",
+    "cumulative": -62.9604
+  },
+  {
+    "ts": "2026-12-31T20:49:52",
+    "pnl": 0.2366,
+    "reason": "stale exit SBAC",
+    "cumulative": -62.7238
   }
 ]
