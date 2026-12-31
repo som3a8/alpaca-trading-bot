@@ -408,5 +408,15 @@
     "hold_total": 0,
     "total_pnl": 1.4756,
     "trade_count": 1
+  },
+  "SHOO": {
+    "buy_correct": 0,
+    "buy_total": 1,
+    "sell_correct": 0,
+    "sell_total": 0,
+    "hold_correct": 0,
+    "hold_total": 0,
+    "total_pnl": -0.2408,
+    "trade_count": 1
   }
 }

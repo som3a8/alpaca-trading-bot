@@ -418,5 +418,11 @@
     "pnl": 1.4756,
     "reason": "stale exit DHI",
     "cumulative": -50.4424
+  },
+  {
+    "ts": "2026-12-31T20:59:48",
+    "pnl": -0.2408,
+    "reason": "stale exit SHOO",
+    "cumulative": -50.6832
   }
 ]
