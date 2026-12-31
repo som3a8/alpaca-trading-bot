@@ -340,5 +340,29 @@
     "pnl": -0.3867,
     "reason": "stale exit FSLY",
     "cumulative": 16.4114
+  },
+  {
+    "ts": "2026-12-31T19:43:07",
+    "pnl": -3.501,
+    "reason": "circuit breaker INTC",
+    "cumulative": 12.9104
+  },
+  {
+    "ts": "2026-12-31T21:00:07",
+    "pnl": -0.1989,
+    "reason": "stale exit CME",
+    "cumulative": 12.7115
+  },
+  {
+    "ts": "2026-12-31T21:00:08",
+    "pnl": -0.7637,
+    "reason": "stale exit FOXA",
+    "cumulative": 11.9478
+  },
+  {
+    "ts": "2026-12-31T21:00:08",
+    "pnl": -0.7939,
+    "reason": "stale exit OXY",
+    "cumulative": 11.1539
   }
 ]
