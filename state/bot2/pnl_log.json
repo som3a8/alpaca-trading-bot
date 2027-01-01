@@ -712,5 +712,11 @@
     "pnl": 0.2366,
     "reason": "stale exit SBAC",
     "cumulative": -62.7238
+  },
+  {
+    "ts": "2027-01-01T20:46:42",
+    "pnl": -0.2074,
+    "reason": "stale exit F",
+    "cumulative": -62.9312
   }
 ]
