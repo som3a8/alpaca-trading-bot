@@ -364,5 +364,29 @@
     "pnl": -0.7939,
     "reason": "stale exit OXY",
     "cumulative": 11.1539
+  },
+  {
+    "ts": "2027-01-01T20:56:34",
+    "pnl": -0.16,
+    "reason": "stale exit CME",
+    "cumulative": 10.9939
+  },
+  {
+    "ts": "2027-01-01T20:56:34",
+    "pnl": -0.7637,
+    "reason": "stale exit FOXA",
+    "cumulative": 10.2302
+  },
+  {
+    "ts": "2027-01-01T20:56:34",
+    "pnl": -0.7939,
+    "reason": "stale exit OXY",
+    "cumulative": 9.4363
+  },
+  {
+    "ts": "2027-01-01T20:56:34",
+    "pnl": 0.5648,
+    "reason": "stale exit XOM",
+    "cumulative": 10.0011
   }
 ]

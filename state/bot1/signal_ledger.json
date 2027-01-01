@@ -501,32 +501,42 @@
   },
   "CME": {
     "buy_correct": 0,
-    "buy_total": 1,
+    "buy_total": 2,
     "sell_correct": 0,
     "sell_total": 0,
     "hold_correct": 0,
     "hold_total": 0,
-    "total_pnl": -0.1989,
-    "trade_count": 1
+    "total_pnl": -0.3589,
+    "trade_count": 2
   },
   "FOXA": {
     "buy_correct": 0,
-    "buy_total": 1,
+    "buy_total": 2,
     "sell_correct": 0,
     "sell_total": 0,
     "hold_correct": 0,
     "hold_total": 0,
-    "total_pnl": -0.7637,
-    "trade_count": 1
+    "total_pnl": -1.5274,
+    "trade_count": 2
   },
   "OXY": {
     "buy_correct": 0,
+    "buy_total": 2,
+    "sell_correct": 0,
+    "sell_total": 0,
+    "hold_correct": 0,
+    "hold_total": 0,
+    "total_pnl": -1.5878,
+    "trade_count": 2
+  },
+  "XOM": {
+    "buy_correct": 1,
     "buy_total": 1,
     "sell_correct": 0,
     "sell_total": 0,
     "hold_correct": 0,
     "hold_total": 0,
-    "total_pnl": -0.7939,
+    "total_pnl": 0.5648,
     "trade_count": 1
   }
 }
